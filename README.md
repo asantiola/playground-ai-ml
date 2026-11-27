@@ -62,5 +62,5 @@ fi
     - http://localhost:12434/engines/v1
     - http://model-runner.docker.internal/engines/v1
     - to enjoy gemma4:
-        - docker model configure ai/gemma4:12B -- --ctx-size 8192 --reasoning off
+        - docker model configure hf.co/unsloth/gemma-4-12B-it-qat-GGUF:UD-Q4_K_XL -- --ctx-size 8192 --reasoning off
         - or add it in devcontainer.json

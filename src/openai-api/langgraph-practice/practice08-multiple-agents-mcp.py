@@ -46,7 +46,7 @@ async def run_client():
 
     tools = await client.get_tools()
     llm = ChatOpenAI(
-        model="ai/gemma4:12B",
+        model="hf.co/unsloth/gemma-4-12B-it-qat-GGUF:UD-Q4_K_XL",
         base_url=openai_base_url,
         api_key=api_key,
         temperature=1.0,
